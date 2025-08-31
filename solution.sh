@@ -2,10 +2,10 @@
 
 # 1. Sort the contents of "numbers.txt" in ascending order
 # Your command here
-sort -m numbers.txt 
+sort -n numbers.txt
 
 # 2. Print the IP address of the machine
-# Your command hereg
+# Your command here
 ifconfig
 
 # 3. Show the contents of a file named "readme.txt" in the current directory
@@ -16,6 +16,7 @@ cat readme.txt
 # Your command here
 wc -l data.csv
 
+
 # 5. Find all files containing the word "error" in the "logs" folder
 # Your command here
 grep -r "error" logs
@@ -23,6 +24,7 @@ grep -r "error" logs
 # 6. Display the last 10 lines of "app.log"
 # Your command here
 tail app.log
+
 # 7. Change permissions of "script.sh" to make it executable for everyone
 # Your command here
 chmod +x script.sh
@@ -38,7 +40,6 @@ history | tail -n 20
 # 10. Show processes sorted by memory usage
 # Your command here
 ps aux --sort=%mem
-
 # 11. Find all directories named "backup" anywhere on the system
 # Your command here
 find / -type d -name "backup"
